@@ -1,0 +1,1 @@
+Learn how to make a simple contact list app using the MEAN stack.
